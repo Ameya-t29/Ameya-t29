@@ -1,12 +1,13 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there!+%F0%9F%91%8B+I'm+Ameya+Tamanekar;AI%2FML+Enthusiast;Aspiring+AI/ML+Data+SCience+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=AI%2FML+Enthusiast;Data+Processing;Project+Building" alt="AI/ML Enthusiast — Data Processing — Project Building" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&text=AI%2FML%20%7C%20Software%20Development&fontSize=30&fontAlignY=38&color=gradient&customColorList=6,11,20&animation=twinkling" alt="Animated banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&text=AI%2FML%20%7C%20Data%20Science&fontSize=30&fontAlignY=38&color=gradient&customColorList=6,11,20&animation=twinkling" alt="AI/ML | Data Science" />
 </p>
 
+### AI/ML | Data Science
 ### AI/ML Enthusiast | Aspiring Software Developer | Data Science | Exploring Deep Learning
 
 I'm an Information Technology undergraduate passionate about building intelligent applications and solving real-world problems through technology.
