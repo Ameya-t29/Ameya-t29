@@ -69,7 +69,6 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
 
 | Project | Description | Technologies |
 |---|---|---|
-| [**AI Real-Time Gym Coach**](https://github.com/Madhura-Kedar/NexAI_AI_01) | Provides real-time AI fitness coaching with pose detection and exercise tracking. | Python, OpenCV, MediaPipe, Streamlit |
 | [**Smart Clustering**](https://github.com/Ameya-t29/SmartCart-Intelligence) | Segments customers using K-Means and hierarchical clustering techniques. | Python, Scikit-learn, Machine Learning |
 | [**CreditWise**](https://github.com/Ameya-t29/CreditWise) | Predicts loan approvals with explainable ML insights and what-if analysis. | Python, Machine Learning |
 | [**Energy Guard**](https://github.com/aryadharmadhikari/DevOps_Energy_Guard) | Monitors energy usage and evaluates machine learning predictions collaboratively. | Python, Machine Learning, Git, DevOps |
