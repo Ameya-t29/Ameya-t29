@@ -23,19 +23,6 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [**AI Real-Time Gym Coach**](https://github.com/Madhura-Kedar/NexAI_AI_01) | Provides real-time AI fitness coaching with pose detection and exercise tracking. | Python, OpenCV, MediaPipe, Streamlit |
-| [**Smart Clustering**](https://github.com/Ameya-t29/SmartCart-Intelligence) | Segments customers using K-Means and hierarchical clustering techniques. | Python, Scikit-learn, Machine Learning |
-| [**CreditWise**](https://github.com/Ameya-t29/CreditWise) | Predicts loan approvals with explainable ML insights and what-if analysis. | Python, Machine Learning |
-| [**Energy Guard**](https://github.com/aryadharmadhikari/DevOps_Energy_Guard) | Monitors energy usage and evaluates machine learning predictions collaboratively. | Python, Machine Learning, Git, DevOps |
-| [**Flappy Bird AI**](https://github.com/Ameya-t29/Flappy-bird-game) | Trains a DQN agent with reinforcement learning to play Flappy Bird. | Python, DQN, Gymnasium, PyTorch |
-| [**Text Summarizer**](https://github.com/Ameya-t29/Text-Summarizer) | Generates concise text summaries using a locally deployed T5 Transformer model. | Python, FastAPI, PyTorch, Transformers |
-
----
-
 ## 🧰 Tech Stack & Tools
 
 ### Programming Languages
@@ -75,6 +62,19 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [**AI Real-Time Gym Coach**](https://github.com/Madhura-Kedar/NexAI_AI_01) | Provides real-time AI fitness coaching with pose detection and exercise tracking. | Python, OpenCV, MediaPipe, Streamlit |
+| [**Smart Clustering**](https://github.com/Ameya-t29/SmartCart-Intelligence) | Segments customers using K-Means and hierarchical clustering techniques. | Python, Scikit-learn, Machine Learning |
+| [**CreditWise**](https://github.com/Ameya-t29/CreditWise) | Predicts loan approvals with explainable ML insights and what-if analysis. | Python, Machine Learning |
+| [**Energy Guard**](https://github.com/aryadharmadhikari/DevOps_Energy_Guard) | Monitors energy usage and evaluates machine learning predictions collaboratively. | Python, Machine Learning, Git, DevOps |
+| [**Flappy Bird AI**](https://github.com/Ameya-t29/Flappy-bird-game) | Trains a DQN agent with reinforcement learning to play Flappy Bird. | Python, DQN, Gymnasium, PyTorch |
+| [**Text Summarizer**](https://github.com/Ameya-t29/Text-Summarizer) | Generates concise text summaries using a locally deployed T5 Transformer model. | Python, FastAPI, PyTorch, Transformers |
 
 ---
 
