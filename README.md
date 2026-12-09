@@ -42,13 +42,11 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 ### Web Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
@@ -68,6 +66,7 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
 I'm always interested in learning, collaborating on innovative projects, and connecting with fellow developers.
 
 - 💼 GitHub: [@Ameya-t29](https://github.com/Ameya-t29)
+- Linked in : https://www.linkedin.com/in/ameya-tamanekar-75b815365
 - 💬 Open to: AI/ML Projects | Software Development | Collaborations
 
 ---
