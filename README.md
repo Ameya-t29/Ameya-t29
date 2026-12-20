@@ -71,7 +71,7 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Deep Learning, and 
 |---|---|---|
 | [**Smart Clustering**](https://github.com/Ameya-t29/SmartCart-Intelligence) | Segments customers using K-Means and hierarchical clustering techniques. | Python, Scikit-learn, Machine Learning |
 | [**CreditWise**](https://github.com/Ameya-t29/CreditWise) | Predicts loan approvals with explainable ML insights and what-if analysis. | Python, Machine Learning |
-| [**Energy Guard**](https://github.com/aryadharmadhikari/DevOps_Energy_Guard) | Monitors energy usage and evaluates machine learning predictions collaboratively. | Python, Machine Learning, Git, DevOps |
+| [**Reatil Analytics**](https://github.com/aryadharmadhikari/DevOps_Energy_Guard) | AI-powered retail analytics platform for sales forecasting, customer segmentation, churn prediction, and business insights. | Python, Pandas, PostgreSQL, Supabase, Scikit-learn, XGBoost, Plotly, Streamlit.|
 | [**Flappy Bird AI**](https://github.com/Ameya-t29/Flappy-bird-game) | Trains a DQN agent with reinforcement learning to play Flappy Bird. | Python, DQN, Gymnasium, PyTorch |
 | [**Text Summarizer**](https://github.com/Ameya-t29/Text-Summarizer) | Generates concise text summaries using a locally deployed T5 Transformer model. | Python, FastAPI, PyTorch, Transformers |
 
